@@ -984,3 +984,12 @@ footer { background: var(--bg); padding-bottom: 2.5rem; }
   .cx-hero-media { aspect-ratio: 4 / 3; max-height: none; }
   .cx-cred { grid-template-columns: 1fr; }
 }
+
+/* Ceramic before/after pair + ceramic add-ons (added 2026-12-14) */
+.cx-ba { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 980px; margin: 0 auto; }
+.cx-ba figure { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.cx-ba img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.cx-ba figcaption { padding: .9rem 1.1rem 1rem; color: var(--muted); font-size: .88rem; display: grid; gap: .15rem; }
+.cx-ba figcaption strong { color: var(--text); font-size: 1rem; }
+@media (max-width: 560px) { .cx-ba { gap: 8px; } .cx-ba figcaption { padding: .7rem .8rem .8rem; font-size: .8rem; } .cx-ba .tag { top: 10px; } .cx-ba .tag.b { left: 10px; } .cx-ba .tag.a { right: 10px; } }
+@media (min-width: 1081px) { .cx-addons { grid-template-columns: 180px repeat(3, 1fr); } .cx-addons .addons-label { grid-row: span 2; } }
